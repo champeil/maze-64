@@ -1,5 +1,7 @@
 # 64-Maze Speedrun — exact shortest-path solver
 
+![Maze 64](docs/intro.png)
+
 Reusable exact maze solver in one Python file (standard library only),
 built to the make.fun "The 64-Maze Speedrun: Least CPU Wins" brief.
 Built and verified locally; not submitted to make.fun (entry fee not
